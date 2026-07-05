@@ -1,0 +1,66 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+DATATHON/
+Comprimer/
+*.egg-info/
+*.exe
+*.dll
+
+# Données médicales & datasets (ne pas publier)
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.db
+*.sqlite
+*.parquet
+
+# Images médicales
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.bmp
+img_resized_all_450/
+masks_json/
+masksjson2/
+VFP1/
+VFP2/
+VFP3/
+codedatathon/
+__MACOSX/
+
+# Archives
+*.zip
+
+# Dossiers UUID (data brute)
+18e16d14-*/
+4abd7a0e-*/
+506462be-*/
+6471b8c8-*/
+73e4da8e-*/
+8bd9e38c-*/
+d3747d27-*/
+bc487a23-*/
+3c2edd67-*/
+47669eb6-*/
+bbd401a1-*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
